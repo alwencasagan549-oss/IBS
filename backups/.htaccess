@@ -1,0 +1,6 @@
+# Deny access to backup files from web
+Order deny,allow
+Deny from all
+
+# Prevent directory listing
+Options -Indexes
